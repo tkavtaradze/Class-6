@@ -1,0 +1,157 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background-color: rgba(236, 242, 248, 1);
+}
+
+.container {
+    border: 1px;
+    display: grid;
+    width: 70%;
+    height: 80vh;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: 
+        "Daniel Daniel Jonathan Kira"
+        "Jeanette Patrick Patrick Kira";
+    gap: 10px;
+    padding: 10px;
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: normal;
+    padding: 15px;
+}
+
+.name_1 {
+    font-weight: 500px;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items:center;
+}
+
+.name_2 {
+    font-weight: 500px;
+    font-size: 10px;
+    color: rgba(72, 85, 106, 1);
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items:center;
+}
+
+.verified_1 {
+    font-weight: 500px;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 1);
+    opacity: 50%;
+}
+
+.verified_2 {
+    font-weight: 500px;
+    font-size: 10px;
+    color: rgba(72, 85, 106, 1);
+    opacity: 50%;
+}
+
+.text_1 {
+    font-weight: 600px;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 1);
+}
+
+.text_2 {
+    font-weight: 500px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 1);
+    opacity: 70%;
+}
+
+.text_3 {
+    font-weight: 600px;
+    font-size: 20px;
+    columns: rgba(72, 85, 106, 1);
+}
+
+.text_4 {
+    font-weight: 500px;
+    font-size: 13px;
+    color: rgba(72, 85, 106, 1);
+    opacity: 70%;
+}
+
+.text_5 {
+    font-weight: 500px;
+    font-size: 13px;
+    columns: rgba(207, 207, 207, 1);
+    opacity: 70%;
+}
+
+.text_6 {
+    font-weight: 600px;
+    font-size: 23px;
+    color: rgba(236, 242, 248, 1);
+}
+
+.box_1 {
+    background-color: rgba(115, 63, 200, 1);
+    grid-area: Daniel;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-content:space-evenly;
+    padding: 20px;
+}
+
+.box_2 {
+    background-color: rgba(72, 85, 106, 1);
+    grid-area: Jonathan;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-content:space-evenly ;
+    padding: 20px;
+}
+
+.box_3 {
+    background-color: rgba(255, 255, 255, 1);
+    grid-area: Kira;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-content:space-evenly ;
+    padding: 20px;
+}
+
+.box_4 {
+    background-color: rgba(255, 255, 255, 1);
+    grid-area: Jeanette;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-content:space-evenly ;
+    padding: 20px;
+}
+
+.box_5 {
+    background-color: rgba(25, 32, 45, 1);
+    grid-area: Patrick;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-content:space-evenly ;
+    padding: 20px;
+}
